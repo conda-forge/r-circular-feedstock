@@ -3,7 +3,7 @@
 
 package:
   name: r-circular
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3925622cd99d902d2c0e11b85127873f3d301f2b9db05edf722a9c10731f7ddc
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
